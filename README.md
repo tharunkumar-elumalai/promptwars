@@ -1,0 +1,2 @@
+# promptwars
+software for competition 
